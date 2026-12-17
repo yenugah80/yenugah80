@@ -33,22 +33,27 @@ I hold a Master of Science in Business Analytics from Northwood University with 
 
 ## My Journey
 
-My engineering journey began with a **Bachelor's in Electronics & Communication Engineering**, where I developed a strong foundation in programming microcontrollers, signal processing, and computational systems. My curiosity about data and intelligent systems led me to pursue a **Master's in Business Analytics with a specialization in Data Science**.
+```mermaid
+flowchart LR
+    A["Electronics Engineering"] --> B["Data Science"]
+    B --> C["Enterprise AI"]
+    C --> D["AI Architecture & Leadership"]
 
-Throughout my career, I have worked with **Apple**, **Bank of America**, and **Macy's Inc.**, and currently working with **PwC (PricewaterhouseCoopers)** with **ORION INNOVATION** as a **Senior Lead AI Engineer**.
+    style A fill:#172554,stroke:#60a5fa,color:#fff
+    style B fill:#312e81,stroke:#a78bfa,color:#fff
+    style C fill:#4c1d95,stroke:#c084fc,color:#fff
+    style D fill:#831843,stroke:#f65c8e,color:#fff
+```
 
-My engineering experience spans the architecture, development, and delivery of:
+**Apple · Bank of America · Macy's · PwC**
 
-- Enterprise AI systems and agentic orchestration frameworks and platforms
-- LLM evaluation, reliability, and observability systems
-- Retrieval-augmented generation and intelligent knowledge architectures
-- Financial intelligence, regulatory AI, and NLP-based fraud detection systems
-- Full-stack AI products and multimodal applications
-- Enterprise data infrastructure, forecasting, and intelligent automation
+Currently working as a **Senior Lead AI Engineer**, focusing on enterprise AI architecture, agentic systems, LLM evaluation, and engineering reliability.
 
-My professional journey has evolved from data science and analytical engineering into **AI systems architecture, technical leadership, and applied AI research**, with an emphasis on architectural accountability, engineering rigor, and system reliability.
+**Research & Contributions:** Harvard Business School · IEEE AIRC 2025 · IBAC 2025 & 2026
 
-Beyond enterprise engineering, I've contributed to **data-driven simulations at Harvard Business School** and conducted research in **Responsible AI and Generative AI Governance**, with my current research interests centered on **LLM reliability, interpretability, and reproducibility**.
+**Research Interests:** LLM Reliability · Interpretability · Reproducibility
+
+---
 ---
 
 ## 📊 GitHub Stats

@@ -1,4 +1,4 @@
-![Status](https://img.shields.io/badge/Status-Building%20Reliable%20AI%20Systems-brightgreen)
+![Status](https://img.shields.io/badge/Status-Building%20Reliable Agentic %20AI%20Systems-brightgreen)
 ![Domains](https://img.shields.io/badge/Domains-Finance%2C%20Healthcare%2C%20Supply%20Chain-blue)
 ![Stack](https://img.shields.io/badge/Stack-GenAI%20Architecture%20%7C%20Agentic%20Systems%20%7C%20RAG%20Pipelines%20%7C%20MLOps%20%7C%20Cloud%20AI-yellow)
 ![Publications](https://img.shields.io/badge/Publications-IEEE%20AIRC%202025%20%7C%20IBAC%202025-00629B?logo=ieee&logoColor=white)

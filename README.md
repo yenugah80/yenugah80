@@ -1,141 +1,131 @@
-![Status](https://img.shields.io/badge/Status-Actively%20Exploring%20Cool%20Problems-brightgreen)
-![Domains](https://img.shields.io/badge/Domains-Finance%2C%20Healthcare%2C%20Supply%20Chain-blue)
-![Stack](https://img.shields.io/badge/Stack-GenAI%20Architecture%20%7C%20Agentic%20Systems%20%7C%20RAG%20Pipelines%20%7C%20MLOps%20%7C%20Cloud%20AI-yellow)
-![Publications](https://img.shields.io/badge/Publications-IEEE%20AIRC%202025%20%7C%20IBAC%202025-00629B?logo=ieee&logoColor=white)
-![Repos](https://img.shields.io/badge/Public%20Repos-46+-informational?logo=github&logoColor=white)
+<h1 align="center">Harika Yenuga</h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yenugah80&color=F65C8E&style=for-the-badge" />
+  <strong>Senior Lead AI Engineer · AI Systems Architecture · Applied Research</strong>
 </p>
 
-<div align="center">
+<p align="center">
+  Agentic Systems &nbsp; / &nbsp; LLM Evaluation & Reliability &nbsp; / &nbsp; Full-Stack AI Engineering
+</p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=900&color=F65C8E&center=true&vCenter=true&width=850&lines=AI+Lead+Engineer+%7C+Senior+Data+Scientist;Generative+AI+%E2%80%A2+Agentic+Systems+%E2%80%A2+AI+Architecture;Applied+AI+Research+%26+Product+Engineering)](https://git.io/typing-svg)
-<br>
+<p align="center">
+  <a href="https://www.linkedin.com/in/harika-ye">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://substack.com/@harikayenuga">The Data Byte</a> &nbsp;·&nbsp;
+  <a href="https://medium.com/@harikayenuga">Medium</a> &nbsp;·&nbsp;
+  <a href="mailto:harika20y@gmail.com">Email</a>
+</p>
 
-</div>
+<p align="center">
+  <a href="#about-me">About</a> &nbsp; / &nbsp;
+  <a href="#selected-engineering-work">Engineering</a> &nbsp; / &nbsp;
+  <a href="#research">Research</a> &nbsp; / &nbsp;
+  <a href="#technical-capabilities">Capabilities</a>
+</p>
 
 ---
 
 ## About Me
 
-I've spent the last several years building AI and data systems inside environments where the work doesn't stop at experimentation.
+I am a Senior Lead AI Engineer working on the architecture, engineering, and evaluation of enterprise AI systems. My work spans LLM orchestration, agentic workflows, retrieval architectures, backend services, and the full-stack infrastructure required to operate AI applications reliably.
 
-My background sits across AI engineering, analytics, backend systems, and product development. I work mostly in Python building APIs, retrieval pipelines, orchestration workflows, analytics platforms, and infrastructure around large language models.
+My current focus is on evaluating how large language models behave across models, contexts, and execution conditions. This involves designing evaluation workflows, tracing discrepancies from aggregated metrics back to raw model responses, and understanding how orchestration and data processing decisions influence the reliability of downstream results.
 
-Over the years, I've contributed to projects across retail, banking, healthcare, and enterprise analytics environments. That work has included fraud intelligence systems, RAG applications, forecasting workflows, multimodal AI products, enterprise dashboards, workflow automation, and AI governance initiatives.
+I approach AI engineering at the system level. Architecture, model behavior, data quality, evaluation methodology, observability, latency, and cost are interconnected engineering concerns. I care about making these trade-offs explicit, building systems that can be independently evaluated, and ensuring that technical decisions remain defensible as requirements evolve.
 
-Outside engineering work, I've contributed to research around Responsible AI and Generative AI governance through IEEE AIRC 2025 and IBAC 2025, with a focus on transparency, explainability, and long-term system trust.
+My background spans enterprise AI, applied machine learning, data engineering, analytics, and product development across financial services, retail, and healthcare.
 
-I hold a Master of Science in Business Analytics from Northwood University with a concentration in Data Science and a GPA of 3.87.
+## Selected Engineering Work
 
----
+| Project | Technical direction |
+| :--- | :--- |
+| **[Nexus Research Agent](https://github.com/yenugah80/nexus-research-agent)** | Agentic research system with parallel subagents, tool execution, hybrid retrieval, session memory, streaming synthesis, and agent-level execution traces. |
+| **[Self-Healing ML Pipeline](https://github.com/yenugah80/Self-Healing-ML-Pipeline)** | Research implementation of a closed-loop ML system for autonomous performance monitoring, drift detection, candidate model retraining, and recovery. |
+| **[Connector Architecture](https://github.com/yenugah80/connector-architecture)** | Architecture blueprint for integrating AI-assisted workflows with Linear, Jira, and Notion through structured handoffs, read-before-write controls, and feedback loops. |
+| **[MFT: My Flow Tracker](https://github.com/yenugah80/MFT)** | Full-stack AI wellness product spanning React Native, TypeScript, Node.js, PostgreSQL, LLM integration, and deployment infrastructure. |
+| **[AI Usage Tracker](https://github.com/yenugah80/ai-usage-tracker)** | Cross-platform engineering utility for visualizing AI usage, session activity, token consumption, and estimated costs. |
 
-## My Journey
+<p><a href="https://github.com/yenugah80?tab=repositories"><strong>Explore all repositories →</strong></a></p>
 
-I began with a **Bachelor's in Electronics & Communication Engineering**, programming microcontrollers and decoding signal systems. That passion led me to pursue a **Master's in Business Analytics** in Michigan.
+## Research
 
-I've since worked with **Apple**, **Bank of America**, and **Macy's Inc.**, where I led and contributed to:
+My research interests center on **LLM reliability, interpretability, and reproducibility**. I am particularly interested in how evaluation design, orchestration, context, and model variability influence the behavior of AI systems in real-world applications.
 
-- Business process automation & forecasting optimization
-- Financial and regulatory AI systems
-- NLP-based fraud detection and AI governance models
-- Health-tech product development (GPT + FAISS + LangChain)
-- Enterprise BI dashboards and automated analytics pipelines
+### Selected research work
 
-I've also contributed to **data-driven simulations at Harvard Business School**, and conducted **GenAI ethics research**, designing systems for compliance, productivity, and behavior analytics.
+**[Self-Healing Machine Learning Pipelines Using Agentic AI: A Framework for Autonomous Model Monitoring and Retraining](https://github.com/yenugah80/Self-Healing-ML-Pipeline)**  
+IBAC 2026 · Co-authored with Mohammad Nasim and Itauma Itauma.
 
----
+Explores autonomous monitoring and recovery mechanisms for machine learning models under changing data distributions, with a reproducible fraud-detection experiment.
 
-## 📊 GitHub Stats
+**[Revolutionizing Recruitment: Enhanced Machine Learning Models for Bias Mitigation and Efficiency](https://github.com/yenugah80/Revolutionizing-Recruitment-Enhanced-Machine-Learning-Models-for-Bias-Mitigation-and-Efficiency)**  
+IBAC 2025 · Responsible AI, model fairness, and explainability.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yenugah80&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" height="170"/>
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yenugah80&layout=compact&theme=radical&hide_border=true&langs_count=8&count_private=true" height="170"/>
-</p>
+Investigates fairness-aware machine learning, feature attribution, and bias mitigation in recruitment decision systems.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yenugah80&theme=radical&hide_border=true" />
-</p>
+**[Optimizing Recruitment: Harnessing Machine Learning for Predictive Hiring Decisions](https://github.com/yenugah80/Optimizing-Recruitment-Harnessing-Machine-Learning-for-Predictive-Hiring-Decisions)**  
+Applied ML research · Predictive modeling and comparative evaluation.
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=yenugah80&theme=radical&no-frame=true&row=1&column=7&margin-w=8" />
-</p>
+Compares ensemble classifiers for hiring prediction and provides the associated dataset, notebook, and research materials.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yenugah80&theme=react-dark&hide_border=true&area=true" />
-</p>
+My earlier research contributions also include work associated with IEEE AIRC 2025, with an emphasis on transparent and accountable AI.
 
----
+### Current research direction
 
-## Tech Stack
+- Reliability and reproducibility of LLM outputs across repeated and varied evaluation conditions.
+- Evaluation methodologies for reasoning, retrieval-grounded generation, and agentic workflows.
+- Traceability and failure analysis across model responses, orchestration boundaries, and aggregate metrics.
+- Interpretability and responsible deployment of AI systems.
 
-| **Category** | **Tools & Technologies** |
-|---------------|--------------------------|
-| **Languages & Frameworks** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square&logo=sqlite&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1E90FF?style=flat-square&logo=chainlink&logoColor=white) ![HuggingFace](https://img.shields.io/badge/HuggingFace-F9DC5C?style=flat-square&logo=huggingface&logoColor=black) |
-| **GenAI & LLM Frameworks** | ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-4B8BBE?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-0055A4?style=flat-square&logo=meta&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![Transformers](https://img.shields.io/badge/Transformers-FFB000?style=flat-square&logo=huggingface&logoColor=black) |
-| **Cloud & Data Engineering** | ![AWS S3](https://img.shields.io/badge/AWS_S3-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Redshift](https://img.shields.io/badge/Redshift-8C3AFA?style=flat-square&logo=amazon-redshift&logoColor=white) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white) ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square) |
-| **Big Data & Streaming** | ![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apache-spark&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=white) |
-| **MLOps & Infra** | ![Databricks](https://img.shields.io/badge/Azure_Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
-| **Visualization** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) |
-| **Research & Experimentation** | ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white) ![IEEE](https://img.shields.io/badge/IEEE-00629B?style=flat-square&logo=ieee&logoColor=white) |
+## Technical Capabilities
 
----
+| Engineering domain | Areas of focus |
+| :--- | :--- |
+| **AI Systems Architecture** | System decomposition, service boundaries, model integration, architecture trade-offs, resilience, and scalability |
+| **Agentic AI & LLM Engineering** | Multi-agent orchestration, tool calling, context management, structured outputs, stateful workflows, and human review |
+| **Evaluation & Reliability** | Multi-model evaluation, response traceability, benchmarking, discrepancy analysis, reproducibility, and failure investigation |
+| **Retrieval & Knowledge Systems** | RAG, semantic and hybrid retrieval, vector indexing, grounding, and knowledge integration |
+| **Full-Stack Engineering** | API design, asynchronous workflows, backend services, data models, web and mobile interfaces, and streaming |
+| **ML & Data Infrastructure** | Model monitoring, feature pipelines, distributed data processing, deployment, and CI/CD |
+| **Technical Leadership** | Architecture decisions, engineering standards, technical reviews, delivery planning, and translating research into engineering practice |
 
-## Featured Projects
+<details>
+<summary><strong>Languages, frameworks & infrastructure</strong></summary>
 
-### MyFoodTracker - The Pocket Nutrition Coach
-> *AI-powered nutrition and fitness companion*
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Python, TypeScript, JavaScript, SQL, PySpark |
+| AI & ML | OpenAI, Anthropic, LangChain, LlamaIndex, Hugging Face Transformers, PyTorch, TensorFlow, scikit-learn, XGBoost |
+| Retrieval & Storage | FAISS, ChromaDB, PostgreSQL, Redis |
+| Application Engineering | FastAPI, Node.js, Express, Next.js, React Native |
+| Data Engineering | Spark, Kafka, Airflow, dbt, Snowflake, Redshift, Hadoop |
+| Cloud & MLOps | AWS S3, Azure Databricks, Railway, Cloudflare Workers, Docker, Kubernetes, MLflow, GitHub Actions |
+| Analytics & Research | Pandas, NumPy, Power BI, Tableau, Jupyter, SHAP, LIME |
 
-![React Native](https://img.shields.io/badge/Frontend-React%20Native-blue) ![PostgreSQL](https://img.shields.io/badge/Backend-PostgreSQL-336791) ![GPT-4](https://img.shields.io/badge/AI--Powered-GPT--4-6C63FF?style=flat-square&logo=openai&logoColor=white)
+</details>
 
-- Gamifies nutrition logging with voice, barcode, and photo inputs
-- Integrates GPT-4 for personalized meal recommendations
-- Built with React Native and PostgreSQL, styled for scalability and UX
+## Professional Journey
 
----
+My foundation in Electronics and Communication Engineering introduced me to embedded programming and signal systems. I pursued an M.S. in Business Analytics at Northwood University, specializing in Data Science (**GPA: 3.87**).
 
-### Optimizing Recruitment with Responsible AI
-> *Published research accepted at IEEE AIRC 2025 and IBAC 2025*
+My professional experience includes engagements with **Apple, Bank of America, and Macy's**, spanning enterprise analytics, financial and regulatory AI, fraud intelligence, forecasting, healthcare applications, and business process automation. I have also contributed to data-driven simulations at Harvard Business School.
 
-![Research](https://img.shields.io/badge/Focus-Responsible%20AI-red) ![Explainability](https://img.shields.io/badge/Explainability-SHAP-blue)
+Today, my work brings that cross-disciplinary experience into enterprise AI engineering, with a particular emphasis on LLM systems, architectural accountability, and evaluation rigor.
 
-- Reduced human bias through feature interpretability and fairness metrics
-- Explored ethical AI deployment in finance and HR decision systems
+## Writing & Technical Exploration
 
----
+I write about applied AI, software architecture, engineering practices, and developments in the AI ecosystem.
 
-## I Also Write
+- **[The Data Byte](https://substack.com/@harikayenuga)** · Technical perspectives and AI engineering discussions.
+- **[Medium](https://medium.com/@harikayenuga)** · Articles, experiments, and practical engineering insights.
 
-Substack: [The Data Byte](https://substack.com/@harikayenuga)
-Medium: [@harikayenuga](https://medium.com/@harikayenuga)
+## Collaborate
 
-[![Substack](https://img.shields.io/badge/Substack-Follow-FF6719?logo=substack&logoColor=white)](https://substack.com/@harikayenuga)
-[![Medium](https://img.shields.io/badge/Medium-Read-12100E?logo=medium&logoColor=white)](https://medium.com/@harikayenuga)
+I welcome substantive technical discussions, research collaborations, and engineering reviews, especially around agentic architectures, evaluation infrastructure, and trustworthy AI.
 
----
+**Start with a repository.** Read the architecture, reproduce an experiment, open an issue with a technical question, or propose an improvement through a pull request where contributions are permitted.
 
-## Let's Connect
-
-LinkedIn: [linkedin.com/in/harika-ye](https://www.linkedin.com/in/harika-ye)
-Twitter: [@HarikaY](https://twitter.com/HarikaY)
-Email: [harika20y@gmail.com](mailto:harika20y@gmail.com)
+[Explore my work](https://github.com/yenugah80?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/harika-ye) · [Get in touch](mailto:harika20y@gmail.com) · [X / Twitter](https://twitter.com/HarikaY)
 
 ---
 
-### Ask Me About
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20%26%20ML-Model%20Building%20%26%20Deployment-6C63FF?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/GenAI-RAG%20%7C%20LangChain%20%7C%20LLMs-1E90FF?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/MLOps-CI%2FCD%20%7C%20Databricks%20%7C%20MLflow-FF6F00?style=for-the-badge&logo=mlflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data%20Engineering-PySpark%20%7C%20Azure%20%7C%20Airflow-00B5AD?style=for-the-badge&logo=apacheairflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Analytics-Power%20BI%20%7C%20Tableau%20%7C%20SQL-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-</p>
-
----
-
-Thanks for stopping by. I am always interested in conversations around production AI systems, startup discussions, intelligent workflows, and applied GenAI.
-
-~Harika Yenuga
+<p align="center"><sub>Harika Yenuga · AI Engineering & Applied Research</sub></p>

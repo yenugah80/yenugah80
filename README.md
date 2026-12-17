@@ -33,18 +33,22 @@ I hold a Master of Science in Business Analytics from Northwood University with 
 
 ## My Journey
 
-I began with a **Bachelor's in Electronics & Communication Engineering**, programming microcontrollers and decoding signal systems. That passion led me to pursue a **Master's in Business Analytics** in Michigan.
+My engineering journey began with a **Bachelor's in Electronics & Communication Engineering**, where I developed a strong foundation in programming microcontrollers, signal processing, and computational systems. My curiosity about data and intelligent systems led me to pursue a **Master's in Business Analytics with a specialization in Data Science**.
 
-My engineering experience across **Apple**, **Bank of America**, and **Macy's Inc.** spans the design, development, and delivery of:
+Throughout my career, I have worked with **Apple**, **Bank of America**, and **Macy's Inc.**, and currently working with **PwC (PricewaterhouseCoopers)** as a **Senior Lead AI Engineer**.
 
-- Business process automation and forecasting systems
-- AI solutions for financial and regulatory workflows
-- NLP-based fraud intelligence and AI governance models
-- AI-powered healthcare products (GPT + FAISS + LangChain)
-- Enterprise analytics platforms and automated data pipelines
+My engineering experience spans the architecture, development, and delivery of:
 
-I've also contributed to **data-driven simulations at Harvard Business School** and conducted **GenAI ethics research**, exploring how AI systems can support compliance, productivity, and behavioral analytics with greater transparency.
+- Enterprise AI systems and agentic orchestration frameworks and platforms
+- LLM evaluation, reliability, and observability systems
+- Retrieval-augmented generation and intelligent knowledge architectures
+- Financial intelligence, regulatory AI, and NLP-based fraud detection systems
+- Full-stack AI products and multimodal applications
+- Enterprise data infrastructure, forecasting, and intelligent automation
 
+My professional journey has evolved from data science and analytical engineering into **AI systems architecture, technical leadership, and applied AI research**, with an emphasis on architectural accountability, engineering rigor, and system reliability.
+
+Beyond enterprise engineering, I've contributed to **data-driven simulations at Harvard Business School** and conducted research in **Responsible AI and Generative AI Governance**, with my current research interests centered on **LLM reliability, interpretability, and reproducibility**.
 ---
 
 ## 📊 GitHub Stats
@@ -85,7 +89,7 @@ I've also contributed to **data-driven simulations at Harvard Business School** 
 
 ## Featured Projects
 
-### MyFoodTracker - The Pocket Nutrition Coach
+### MFT - The Pocket Nutrition Coach
 > *AI-powered nutrition and fitness companion*
 
 ![React Native](https://img.shields.io/badge/Frontend-React%20Native-blue) ![PostgreSQL](https://img.shields.io/badge/Backend-PostgreSQL-336791) ![GPT-4](https://img.shields.io/badge/AI--Powered-GPT--4-6C63FF?style=flat-square&logo=openai&logoColor=white)
@@ -120,7 +124,6 @@ Medium: [@harikayenuga](https://medium.com/@harikayenuga)
 
 LinkedIn: [linkedin.com/in/harika-ye](https://www.linkedin.com/in/harika-ye)
 Twitter: [@HarikaY](https://twitter.com/HarikaY)
-Email: [harika20y@gmail.com](mailto:harika20y@gmail.com)
 
 ---
 

@@ -33,11 +33,13 @@ I hold a Master of Science in Business Analytics from Northwood University with 
 
 ## My Journey
 
+My journey into AI engineering began with a foundation in **Electronics & Communication Engineering**, followed by a **Master's in Business Analytics with a specialization in Data Science**. Over time, my interests evolved from computational systems and machine learning into architecting intelligent systems at enterprise scale.
+
 ```mermaid
 flowchart LR
-    A["Electronics Engineering"] --> B["Data Science"]
-    B --> C["Enterprise AI"]
-    C --> D["AI Architecture & Leadership"]
+    A["Electronics & Communication in Engineering"] --> B["Data Science & Machine Learning"]
+    B --> C["Enterprise AI & Product Engineering"]
+    C --> D["AI Architecture & Engineering Leadership"]
 
     style A fill:#172554,stroke:#60a5fa,color:#fff
     style B fill:#312e81,stroke:#a78bfa,color:#fff
@@ -45,13 +47,15 @@ flowchart LR
     style D fill:#831843,stroke:#f65c8e,color:#fff
 ```
 
-**Apple · Bank of America · Macy's · PwC**
+My professional journey spans **Apple, Bank of America, Macy's Inc., and PwC (PricewaterhouseCoopers)**, currently working through **Orion Innovation as a Senior Lead AI Engineer**.
 
-Currently working as a **Senior Lead AI Engineer**, focusing on enterprise AI architecture, agentic systems, LLM evaluation, and engineering reliability.
+I work at the intersection of **AI systems architecture, software engineering, technical leadership, and applied research**, with a particular focus on solving complex engineering challenges around orchestration, evaluation, scalability, and system reliability.
 
-**Research & Contributions:** Harvard Business School · IEEE AIRC 2025 · IBAC 2025 & 2026
+### Beyond Enterprise Engineering
 
-**Research Interests:** LLM Reliability · Interpretability · Reproducibility
+My curiosity extends into scientific research and independent product engineering. I've contributed to **data-driven simulations at Harvard Business School** and research associated with **IEEE AIRC 2025, IBAC 2025, and IBAC 2026**.
+
+My current research interests lie in understanding model behavior, improving evaluation methodologies, and advancing the **reliability, interpretability, and reproducibility of large language models**.
 
 ---
 ---

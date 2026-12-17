@@ -1,4 +1,4 @@
-![Status](https://img.shields.io/badge/Status-Actively%20Exploring%20Cool%20Problems-brightgreen)
+![Status](https://img.shields.io/badge/Status-Building%20Reliable%20AI%20Systems-brightgreen)
 ![Domains](https://img.shields.io/badge/Domains-Finance%2C%20Healthcare%2C%20Supply%20Chain-blue)
 ![Stack](https://img.shields.io/badge/Stack-GenAI%20Architecture%20%7C%20Agentic%20Systems%20%7C%20RAG%20Pipelines%20%7C%20MLOps%20%7C%20Cloud%20AI-yellow)
 ![Publications](https://img.shields.io/badge/Publications-IEEE%20AIRC%202025%20%7C%20IBAC%202025-00629B?logo=ieee&logoColor=white)
@@ -10,7 +10,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=900&color=F65C8E&center=true&vCenter=true&width=850&lines=AI+Lead+Engineer+%7C+Senior+Data+Scientist;Generative+AI+%E2%80%A2+Agentic+Systems+%E2%80%A2+AI+Architecture;Applied+AI+Research+%26+Product+Engineering)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=900&color=F65C8E&center=true&vCenter=true&width=850&lines=Senior+Lead+AI+Engineer+%7C+AI+Systems+Architecture;Agentic+AI+%E2%80%A2+LLM+Orchestration+%E2%80%A2+Evaluation;Applied+AI+Research+%26+Engineering+Leadership)](https://git.io/typing-svg)
 <br>
 
 </div>
@@ -19,13 +19,13 @@
 
 ## About Me
 
-I've spent the last several years building AI and data systems inside environments where the work doesn't stop at experimentation.
+I am a Senior Lead AI Engineer focused on the architecture, engineering, and evaluation of enterprise AI systems. My work spans agentic AI, LLM orchestration, retrieval architectures, evaluation frameworks, and full-stack AI engineering.
 
-My background sits across AI engineering, analytics, backend systems, and product development. I work mostly in Python building APIs, retrieval pipelines, orchestration workflows, analytics platforms, and infrastructure around large language models.
+I approach AI engineering at the system level, taking ownership of architectural decisions and evaluating trade-offs across model behavior, data quality, reliability, scalability, and operational complexity. I value engineering accountability, clear technical rationale, and measurable, reproducible outcomes.
 
-Over the years, I've contributed to projects across retail, banking, healthcare, and enterprise analytics environments. That work has included fraud intelligence systems, RAG applications, forecasting workflows, multimodal AI products, enterprise dashboards, workflow automation, and AI governance initiatives.
+My current work focuses on evaluating LLM behavior across models and contexts, tracing discrepancies from aggregated metrics to raw model responses, and understanding how orchestration and evaluation design influence system reliability. My broader experience spans retail, banking, healthcare, and enterprise analytics.
 
-Outside engineering work, I've contributed to research around Responsible AI and Generative AI governance through IEEE AIRC 2025 and IBAC 2025, with a focus on transparency, explainability, and long-term system trust.
+My research interests center on LLM reliability, interpretability, and reproducibility, building on my earlier contributions to Responsible AI and Generative AI governance through IEEE AIRC 2025 and IBAC 2025.
 
 I hold a Master of Science in Business Analytics from Northwood University with a concentration in Data Science and a GPA of 3.87.
 
@@ -35,15 +35,15 @@ I hold a Master of Science in Business Analytics from Northwood University with 
 
 I began with a **Bachelor's in Electronics & Communication Engineering**, programming microcontrollers and decoding signal systems. That passion led me to pursue a **Master's in Business Analytics** in Michigan.
 
-I've since worked with **Apple**, **Bank of America**, and **Macy's Inc.**, where I led and contributed to:
+My engineering experience across **Apple**, **Bank of America**, and **Macy's Inc.** spans the design, development, and delivery of:
 
-- Business process automation & forecasting optimization
-- Financial and regulatory AI systems
-- NLP-based fraud detection and AI governance models
-- Health-tech product development (GPT + FAISS + LangChain)
-- Enterprise BI dashboards and automated analytics pipelines
+- Business process automation and forecasting systems
+- AI solutions for financial and regulatory workflows
+- NLP-based fraud intelligence and AI governance models
+- AI-powered healthcare products (GPT + FAISS + LangChain)
+- Enterprise analytics platforms and automated data pipelines
 
-I've also contributed to **data-driven simulations at Harvard Business School**, and conducted **GenAI ethics research**, designing systems for compliance, productivity, and behavior analytics.
+I've also contributed to **data-driven simulations at Harvard Business School** and conducted **GenAI ethics research**, exploring how AI systems can support compliance, productivity, and behavioral analytics with greater transparency.
 
 ---
 
@@ -101,8 +101,8 @@ I've also contributed to **data-driven simulations at Harvard Business School**,
 
 ![Research](https://img.shields.io/badge/Focus-Responsible%20AI-red) ![Explainability](https://img.shields.io/badge/Explainability-SHAP-blue)
 
-- Reduced human bias through feature interpretability and fairness metrics
-- Explored ethical AI deployment in finance and HR decision systems
+- Investigated bias mitigation through model interpretability and fairness-aware evaluation
+- Explored responsible AI deployment in finance and HR decision systems
 
 ---
 
@@ -136,6 +136,6 @@ Email: [harika20y@gmail.com](mailto:harika20y@gmail.com)
 
 ---
 
-Thanks for stopping by. I am always interested in conversations around production AI systems, startup discussions, intelligent workflows, and applied GenAI.
+I welcome substantive technical discussions, architecture reviews, and research collaborations around agentic systems, LLM evaluation, and reliable AI engineering. Explore my repositories, examine the design decisions, reproduce an experiment, or open an issue to discuss an improvement.
 
 ~Harika Yenuga

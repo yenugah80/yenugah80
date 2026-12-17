@@ -1,5 +1,3 @@
----
-
 ![Status](https://img.shields.io/badge/Status-Actively%20Exploring%20Cool%20Problems-brightgreen)
 ![Domains](https://img.shields.io/badge/Domains-Finance%2C%20Healthcare%2C%20Supply%20Chain-blue)
 ![Stack](https://img.shields.io/badge/Stack-GenAI%20Architecture%20%7C%20Agentic%20Systems%20%7C%20RAG%20Pipelines%20%7C%20MLOps%20%7C%20Cloud%20AI-yellow)

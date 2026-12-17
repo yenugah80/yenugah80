@@ -35,7 +35,7 @@ I hold a Master of Science in Business Analytics from Northwood University with 
 
 My engineering journey began with a **Bachelor's in Electronics & Communication Engineering**, where I developed a strong foundation in programming microcontrollers, signal processing, and computational systems. My curiosity about data and intelligent systems led me to pursue a **Master's in Business Analytics with a specialization in Data Science**.
 
-Throughout my career, I have worked with **Apple**, **Bank of America**, and **Macy's Inc.**, and currently working with **PwC (PricewaterhouseCoopers) with ORION INNOVATION** as a **Senior Lead AI Engineer**.
+Throughout my career, I have worked with **Apple**, **Bank of America**, and **Macy's Inc.**, and currently working with **PwC (PricewaterhouseCoopers)** with **ORION INNOVATION** as a **Senior Lead AI Engineer**.
 
 My engineering experience spans the architecture, development, and delivery of:
 

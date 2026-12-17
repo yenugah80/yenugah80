@@ -126,22 +126,11 @@ My engineering stack spans AI systems architecture, agentic orchestration, evalu
 - Explored responsible AI deployment in finance and HR decision systems
 
 ---
-
-## I Also Write
-
-Substack: [The Data Byte](https://substack.com/@harikayenuga)
-Medium: [@harikayenuga](https://medium.com/@harikayenuga)
-
-[![Substack](https://img.shields.io/badge/Substack-Follow-FF6719?logo=substack&logoColor=white)](https://substack.com/@harikayenuga)
-[![Medium](https://img.shields.io/badge/Medium-Read-12100E?logo=medium&logoColor=white)](https://medium.com/@harikayenuga)
-
 ---
 
 ## Let's Connect
 
 LinkedIn: [linkedin.com/in/harika-ye](https://www.linkedin.com/in/harika-ye)
-Twitter: [@HarikaY](https://twitter.com/HarikaY)
-
 ---
 
 ### Ask Me About
@@ -158,4 +147,4 @@ Twitter: [@HarikaY](https://twitter.com/HarikaY)
 
 I welcome substantive technical discussions, architecture reviews, and research collaborations around agentic systems, LLM evaluation, and reliable AI engineering. Explore my repositories, examine the design decisions, reproduce an experiment, or open an issue to discuss an improvement.
 
-~Harika Yenuga
+~Harika
